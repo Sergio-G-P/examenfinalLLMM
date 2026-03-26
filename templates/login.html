@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Login Admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Login de administrador</h1>
+</header>
+
+<main class="grid">
+  <section class="card" style="max-width:400px; margin:auto;">
+    
+    <form method="POST" class="form">
+      <input type="text" name="usuario" placeholder="Usuario" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit" class="btn">Entrar</button>
+    </form>
+
+  </section>
+</main>
+
+</body>
+</html>

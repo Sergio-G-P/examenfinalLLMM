@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Portafolio - {{ contenido.datos_personales.nombre }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+
+<body>
+
+  <!-- CABECERA -->
+  <header class="header">
+    <div class="admin-bar">
+      {% if admin %}
+        <a href="/admin" class="btn">Panel</a>
+        <a href="/logout" class="btn btn-outline">Salir</a>
+      {% else %}
+        <a href="/login" class="btn">Login</a>
+      {% endif %}
+    </div>
+    <h1>{{ contenido.datos_personales.nombre }} {{ contenido.datos_personales.apellidos }}</h1>
+    <p>{{ contenido.datos_personales.email }} · {{ contenido.datos_personales.telefono }}</p>
+  </header>
+
+  <!-- GRID PRINCIPAL -->
+  <main class="grid">
+
+    <!-- FORMACIÓN -->
+    <section class="card">
+      <h2>Formación</h2>
+      {% for f in contenido.formacion %}
+        <div class="item">
+          <h3>{{ f.centro }}</h3>
+          <p class="periodo">{{ f.periodo }}</p>
+          <p>{{ f.estudios }}</p>
+        </div>
+      {% endfor %}
+    </section>
+
+    <!-- IDIOMAS -->
+    <section class="card">
+      <h2>Idiomas</h2>
+      {% for idioma in contenido.idiomas %}
+        <p><strong>{{ idioma.idioma }}</strong> — {{ idioma.nivel }}</p>
+      {% endfor %}
+    </section>
+
+    <!-- HABILIDADES TÉCNICAS -->
+    <section class="card">
+      <h2>Habilidades técnicas</h2>
+      <ul>
+        {% for h in contenido.habilidades_tecnicas %}
+          <li>{{ h.categoria }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section class="card">
+      <h2>Certificaciones</h2>
+      {% for c in contenido.certificaciones %}
+        <p><strong>{{ c.titulo }}</strong><br><span>{{ c.duracion }}</span></p>
+      {% endfor %}
+    </section>
+
+    <!-- HABILIDADES PERSONALES -->
+    <section class="card">
+      <h2>Habilidades personales</h2>
+      <div class="tags">
+        {% for h in contenido.habilidades %}
+          <span class="tag">{{ h.tipo }}</span>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="card card-wide">
+      <h2>Proyectos</h2>
+      <div class="projects">
+        {% for p in contenido.proyectos %}
+          <div class="project">
+
+            {% if p.imagen %}
+              <img 
+                src="{{ url_for('static', filename='imagenes/' + p.imagen) }}" 
+                alt="{{ p.proyecto_titulo }}">
+            {% endif %}
+
+            <h3>{{ p.proyecto_titulo }}</h3>
+            <p>{{ p.resumen }}</p>
+
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

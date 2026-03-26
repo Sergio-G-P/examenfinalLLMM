@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Panel de Administración</h1>
+</header>
+
+<main class="grid">
+
+  <!-- AÑADIR -->
+  <section class="card">
+    <h2>Añadir Proyecto</h2>
+
+    <form method="POST" action="/add" class="form">
+      <input type="text" name="titulo" placeholder="Título" required>
+      <textarea name="resumen" placeholder="Resumen" required></textarea>
+      <button type="submit" class="btn">Añadir</button>
+    </form>
+  </section>
+
+  <!-- LISTA -->
+  <section class="card card-wide">
+    <h2>Proyectos</h2>
+
+    <div class="projects">
+      {% for p in contenido.proyectos %}
+        <div class="project">
+          <h3>{{ p.proyecto_titulo }}</h3>
+          <p>{{ p.resumen }}</p>
+
+          <a href="/delete/{{ loop.index0 }}" class="btn btn-outline">Eliminar</a>
+        </div>
+      {% endfor %}
+    </div>
+
+  </section>
+
+</main>
+  <br>
+  <a href="/">Volver</a>
+</body>
+</html>

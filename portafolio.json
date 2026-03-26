@@ -1,0 +1,113 @@
+{
+    "datos_personales":{
+        "nombre":"Sergio",
+        "apellidos":"Garcia Paricio",
+        "email":"sergiogp003@gmail.com",
+        "telefono":"61484913"
+    },
+    "admin": {
+	    "usuario": "sergarp",
+	    "password": "1234"
+    },
+    "formacion":[
+        {
+            "centro":"IES Eduardo Merello",
+            "periodo":"2019 - 2021",
+            "estudios":"Bachillerato Cientifico"
+        },
+        {
+            "centro":"Universidad de Valencia",
+            "periodo":"2021 - 2025",
+            "estudios":"Grado en Ingenieria Telematica (No acabado)"
+        },
+        {
+            "centro":"CEAC",
+            "periodo":"2025 - Presente",
+            "estudios":"ASIR"
+        }
+    ],
+    "idiomas":[
+        {
+            "idioma":"Castellano",
+            "nivel":"Nativo"
+        },
+        {
+            "idioma":"Inglés",
+            "nivel":"C2"
+        }
+    ],
+    "habilidades_tecnicas":[
+        {
+            "categoria":"Conocimientos de programación en C++, Java y Python"
+        },
+        {
+            "categoria":"Conocimientos de HTML y CSS"
+        },
+        {
+            "categoria":"Dominio de uso de Linux y Windows"
+        },
+        {
+            "categoria":"Dominio de programas CAD"
+        },
+        {
+            "categoria":"Dominio del suite de Office"
+        },
+        {
+            "categoria":"Conocimientos sobre el mantenimiento y montaje de ordenadores"
+        }
+    ],
+    "certificaciones":[
+        {
+            "titulo":"Cisco CCNA: Introduction to Networks",
+            "duracion":"70 horas"
+        },
+        {
+            "titulo":"Universidad de Valencia Introducción a la participación en Proyectos Europeos",
+            "duracion":"35 horas"
+        },
+        {
+            "titulo":"Universidad de Valencia El éxito de emprender",
+            "duracion":"20 horas"
+        },
+        {
+            "titulo":"Universidad de Valencia Estrategias para la inserción laboral: Análisis curricular y proceso de selección",
+            "duracion":"10 horas"
+        }
+    ],
+    "habilidades":[
+        {
+            "tipo":"Trabajo en equipo"
+        },
+        {
+            "tipo":"Iniciativa"
+        },
+        {
+            "tipo":"Comunicación efectiva"
+        },
+        {
+            "tipo":"Resolución de problemas"
+        },
+        {
+            "tipo":"Aprendizaje efectivo"
+        }
+    ],
+    "proyectos":[
+        {
+            "proyecto_titulo":"Fotografía",
+            "resumen":"Principiante en fotografía, me gusta hacer fotos en la naturaleza y de automovilismo deportivo",
+            "imagen":"amr.JPG"
+        },
+        {
+            "proyecto_titulo":"Programación de apps para uso personal",
+            "resumen":"Programación de pequeñas apps para mi mismo para automatizar el día a día"
+        },
+        {
+            "proyecto_titulo":"Creación de contenido",
+            "resumen":"Me gusta grabar y editar videos con mis amigos y publicarlos en redes, sobretodo highlights de streams"
+        },
+        {
+            "proyecto_titulo":"Creación LAN domestica",
+            "resumen":"Con ayuda de mi padre hice una LAN para mi casa para que todas las habitaciones tuvieran conexiones ethernet y con switches mara administrar la red"
+        }
+    ]
+}
